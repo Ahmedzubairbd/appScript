@@ -1,3 +1,4 @@
+import pipeOneIncoming from "./pages/pipeOneIncoming";
 import dashboard from "./pages/dashboard";
 import Profile from "./pages/Profile";
 import Contact from "./pages/Contact";
@@ -36,5 +37,10 @@ export const routes = [
     title: "Profile",
     url: "/profile",
     component: Profile,
+  },
+  {
+    title: "pipeOneIncoming",
+    url: "/pipeoneincoming",
+    component: pipeOneIncoming,
   },
 ];
