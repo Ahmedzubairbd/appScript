@@ -1,3 +1,4 @@
+import dashboard from "./pages/dashboard";
 import Profile from "./pages/Profile";
 import Contact from "./pages/Contact";
 import Tasks from "./pages/Tasks";
@@ -5,6 +6,11 @@ import Settings from "./pages/Settings";
 import Home from "./pages/Home";
 
 export const routes = [
+  {
+    title: "Dashboard",
+    url: "/dashboard",
+    component: dashboard,
+  },
   {
     title: "Home",
     url: "/",
